@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.eminbudak33.bayrakavcisi",
+    "sha256_cert_fingerprints": ["B3:44:75:D7:1A:E2:03:EF:A5:D2:00:31:D8:2A:FC:C0:60:9A:AC:1D:29:D3:89:CD:71:8D:7E:7E:03:95:00:82"]
+  }
+}]

@@ -1,8 +1,18 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.eminbudak33.bayrakavcisi",
-    "sha256_cert_fingerprints": ["B3:44:75:D7:1A:E2:03:EF:A5:D2:00:31:D8:2A:FC:C0:60:9A:AC:1D:29:D3:89:CD:71:8D:7E:7E:03:95:00:82"]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eminbudak33.bayrakavcisi",
+      "sha256_cert_fingerprints": ["AF:A4:09:7D:5F:3C:1D:06:72:BB:ED:72:08:89:E2:11:EF:F0:44:21:EF:AF:5F:52:EE:9F:FE:7A:F9:17:4C:D6"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eminbudak33.bayrakavcisi",
+      "sha256_cert_fingerprints": ["B3:44:75:D7:1A:E2:03:EF:A5:D2:00:31:D8:2A:FC:C0:60:9A:AC:1D:29:D3:89:CD:71:8D:7E:7E:03:95:00:82"]
+    }
   }
-}]
+]
